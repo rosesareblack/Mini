@@ -1,0 +1,3 @@
+# GitHub Credentials
+
+GITHUB_PAT: [REDACTED_OLD_TOKEN]

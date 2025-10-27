@@ -1,0 +1,21 @@
+{
+  "name": "codestral-cli",
+  "version": "1.0.0",
+  "description": "GitHub Coding Agent CLI - AI-powered template modification tool",
+  "main": "codestral-cli.js",
+  "bin": {
+    "codestral-cli": "./codestral-cli.js"
+  },
+  "keywords": [
+    "codestral",
+    "github",
+    "ai",
+    "template",
+    "cli"
+  ],
+  "author": "MiniMax Agent",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "todos": {
+    "Coordinator": {
+      "1": {
+        "id": "1",
+        "content": "Analyze existing system architecture and identify components to remove/preserve",
+        "details": "- Review current Supabase setup (4 tables, 3 edge functions)\n- Identify components handling public editing that need removal\n- Determine which Codestral integration logic to preserve\n- Map existing shadcn component knowledge base\n- Document current deployment at https://dihch7nq5rnk.space.minimax.io",
+        "status": "completed",
+        "priority": "high"
+      },
+      "2": {
+        "id": "2",
+        "content": "Design new architecture for GitHub-integrated coding agent",
+        "details": "- Plan dual interface system (CLI + Web App Router)\n- Design GitHub PAT authentication flow\n- Plan template file scanning and analysis system\n- Design automated Git operations (add, commit, push)\n- Plan Vercel webhook integration\n- Design secure developer-focused interfaces",
+        "status": "completed",
+        "priority": "high"
+      },
+      "3": {
+        "id": "3",
+        "content": "Implement GitHub integration backend services",
+        "details": "- Create GitHub API integration edge functions\n- Build repository connection and authentication\n- Implement template file scanning and analysis\n- Add Codestral AI integration for template files\n- Create **ATOMIC** Git operations (commit + push in single transaction)\n- Implement Vercel webhook triggering\n- **UNIFIED API LAYER**: Both CLI and web use same command interpreter routes",
+        "status": "completed",
+        "priority": "high"
+      },
+      "4": {
+        "id": "4",
+        "content": "Build CLI interface for terminal-based operations",
+        "details": "- Create command-line interface for template management\n- Implement GitHub repository commands\n- Add component selection and deployment commands\n- Create automated script execution capabilities\n- Add command history and logging",
+        "status": "completed",
+        "priority": "medium"
+      },
+      "5": {
+        "id": "5",
+        "content": "Build web app router interface for interactive operations",
+        "details": "- Create developer-focused web interface\n- Build repository connection status display\n- Implement template file browser and editor\n- Create command interface for template modifications\n- Add commit logs and deployment status indicators\n- Remove all public editing capabilities",
+        "status": "completed",
+        "priority": "medium"
+      },
+      "6": {
+        "id": "6",
+        "content": "Test and deploy the refactored system",
+        "details": "- Test GitHub repository connections\n- Verify template file scanning and analysis\n- Test automated Git operations\n- Validate Vercel deployment triggers\n- Test both CLI and web interfaces\n- Deploy and verify security (no public editing)",
+        "status": "completed",
+        "priority": "medium"
+      }
+    }
+  }
+}
